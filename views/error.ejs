@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Error Page</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+      padding: 40px;
+    }
+    .container {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 800px;
+      margin: auto;
+    }
+    h1 {
+      color: #c53030;
+      font-size: 28px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      color: #555;
+      font-size: 22px;
+      margin-bottom: 16px;
+    }
+    pre {
+      background-color: #f0f0f0;
+      padding: 16px;
+      border-radius: 6px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1><%= message %></h1>
+    <h2>Status: <%= error.status %></h2>
+    <pre><%= error.stack %></pre>
+  </div>
+</body>
+</html>
